@@ -151,13 +151,13 @@ What has been checked so far:
 | Parsers and analysis | 51 unit tests on images built byte by byte from the specifications: every evidence type in PNG, JPEG, and WebP, plus truncated files, random bytes, corrupt compression, and oversized lengths |
 | Real files | C2PA sample JPEGs from the official `c2pa-rs` test fixtures: the manifest store is reassembled from multiple `APP11` segments and decoded. PNG and WebP samples with EXIF and XMP |
 | Real browser | 27 checks in Chrome 158 with the extension loaded, run once with the Japanese UI and once with the English UI: menu registration, opening from the menu and the icon, each result type, error messages, the permission request, a file chosen from disk, and script injection through image metadata |
+| Manual use | Loaded by a person as an unpacked extension through `chrome://extensions` in an everyday Chrome profile, and confirmed to work |
 
 Not verified:
 
 - **Clicking "Allow" in Chrome's permission dialog.** Automation cannot click it. The steps before it (the request appears) and after it (an allowed site is read) are each covered.
 - **Output files from each real generator.** The generator formats are tested with files built from their documented layouts, not with files produced by the tools themselves.
 - **A real WebP file carrying Content Credentials.** Only a synthetic one is tested.
-- **Manual loading through `chrome://extensions`** has not been done by a person yet.
 
 To build a ZIP for the Chrome Web Store:
 
