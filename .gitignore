@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Packaged extension and its signing key (never commit the .pem)
+*.zip
+*.crx
+*.pem
+dist/
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/

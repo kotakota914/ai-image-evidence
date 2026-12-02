@@ -1,0 +1,86 @@
+{
+  "extName": { "message": "AI Image Evidence Check" },
+  "extDescription": {
+    "message": "画像ファイルに埋め込まれた来歴データ・AI 生成の表示・生成設定を読み取って表示します。画像は外部に送信しません。"
+  },
+  "actionTitle": { "message": "AI Image Evidence Check を開く" },
+  "menuCheck": { "message": "この画像の AI 生成の証拠を調べる" },
+
+  "tagline": { "message": "ファイルに書かれている情報を読み取ります。絵柄から推測はしません。" },
+  "dropTitle": { "message": "ここに画像ファイルをドロップ" },
+  "chooseFile": { "message": "ファイルを選ぶ" },
+  "dropHint": { "message": "PNG・JPEG・WebP に対応。ファイルはこのパソコンの外に出ません。" },
+  "tipSave": {
+    "message": "ヒント: スクリーンショットやコピー&ペーストでは埋め込み情報が失われます。元のファイルを使うか、Web ページ上の画像を右クリックして「$1」を選んでください。"
+  },
+  "statusLoading": { "message": "画像を読み取っています…" },
+
+  "verdictAiTitle": { "message": "AI 生成の証拠が見つかりました" },
+  "verdictAiText": { "message": "このファイルには、生成 AI で作られたことを示す情報が埋め込まれています。" },
+  "verdictAiEditedTitle": { "message": "AI を使った編集の証拠が見つかりました" },
+  "verdictAiEditedText": {
+    "message": "このファイルには、生成 AI で作られた要素を含むことを示す情報が埋め込まれています。"
+  },
+  "verdictInfoTitle": { "message": "埋め込み情報に AI 生成の証拠はありません" },
+  "verdictInfoText": {
+    "message": "埋め込み情報はありますが、AI で作られたことを示すものはありません。ただし、AI 生成ではないという証明にはなりません。"
+  },
+  "verdictNoneTitle": { "message": "埋め込み情報がありません" },
+  "verdictNoneText": {
+    "message": "このファイルには出どころに関する情報が入っていません。これはよくあることです。多くの SNS やメッセージアプリは投稿時に情報を削除し、スクリーンショットには最初から入りません。AI 生成かどうかは、この結果からは何も分かりません。"
+  },
+  "verdictUnsupportedTitle": { "message": "この種類のファイルには対応していません" },
+  "verdictUnsupportedText": { "message": "対応しているのは PNG・JPEG・WebP です。" },
+
+  "findingsTitle": { "message": "ファイルに書かれていた内容" },
+  "f_source_ai": { "message": "「生成 AI が作成」と記載" },
+  "f_source_ai_composite": { "message": "「生成 AI による要素を含む」と記載" },
+  "f_source_other": { "message": "記載されている作成方法" },
+  "f_software_ai": { "message": "生成 AI ツールの名前が記載" },
+  "f_software": { "message": "ソフトウェア" },
+  "f_credit_ai": { "message": "クレジット欄に AI の記載" },
+  "f_camera": { "message": "カメラ" },
+  "f_sd_parameters": { "message": "Stable Diffusion の生成設定" },
+  "f_comfyui": { "message": "ComfyUI のワークフロー" },
+  "f_novelai": { "message": "NovelAI の生成データ" },
+  "f_invokeai": { "message": "InvokeAI の生成データ" },
+  "f_text_other": { "message": "そのほかのテキスト" },
+  "f_c2pa_present": { "message": "来歴データあり。記録したソフト" },
+  "f_c2pa_unreadable": { "message": "来歴データがありますが、読み取れませんでした" },
+
+  "levelAi": { "message": "AI の証拠" },
+  "levelAiEdit": { "message": "AI を利用" },
+  "levelInfo": { "message": "参考" },
+  "srcC2pa": { "message": "来歴データ(C2PA)" },
+  "srcXmp": { "message": "XMP メタデータ" },
+  "srcExif": { "message": "EXIF メタデータ" },
+  "srcPngText": { "message": "PNG のテキスト" },
+
+  "caveatTitle": { "message": "この結果の読み方" },
+  "caveat1": {
+    "message": "表示しているのは、ファイルに書かれている内容です。埋め込み情報は削除も偽装もできるため、証明ではなく手がかりとして扱ってください。"
+  },
+  "caveat2": {
+    "message": "来歴データ(Content Credentials)の電子署名は、ここでは検証していません。検証するには公式ツールを使ってください:"
+  },
+  "caveat3": { "message": "画像はどこにも送信しません。解析はブラウザの中だけで行います。" },
+
+  "permissionText": { "message": "この画像を読み取るには、$1 へのアクセス許可が必要です。" },
+  "permissionButton": { "message": "$1 へのアクセスを許可" },
+  "permissionNote": {
+    "message": "許可は、解析のために画像ファイルを取得する目的にだけ使います。Cookie は送信しません。許可は拡張機能の設定からいつでも取り消せます。許可せずに、画像を保存してここにドロップする方法もあります。"
+  },
+
+  "errTooLarge": { "message": "ファイルが 40 MB を超えています。" },
+  "errRead": { "message": "ファイルを読み取れませんでした。" },
+  "errBadUrl": { "message": "画像のアドレスが正しくありません。" },
+  "errBlob": {
+    "message": "この画像は Web ページの内部にだけ存在するため、拡張機能からは読み込めません。画像を保存して、ここにドロップしてください。"
+  },
+  "errRefused": {
+    "message": "サイトから画像を取得できませんでした。画像を保存して、ここにドロップしてください。"
+  },
+  "errUrlTooLong": {
+    "message": "この画像はページに直接埋め込まれており、大きすぎて受け渡せません。画像を保存して、ここにドロップしてください。"
+  }
+}

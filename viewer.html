@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Image Evidence Check</title>
+    <link rel="icon" href="icons/icon48.png" />
+    <link rel="stylesheet" href="viewer.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/icon48.png" alt="" width="40" height="40" />
+        <div>
+          <h1 data-i18n="extName"></h1>
+          <p data-i18n="tagline"></p>
+        </div>
+      </header>
+
+      <!-- 画像の選び方: ファイルを落とす / 選ぶ -->
+      <section class="card">
+        <label id="drop" for="file">
+          <strong data-i18n="dropTitle"></strong>
+          <span class="button" data-i18n="chooseFile"></span>
+          <small data-i18n="dropHint"></small>
+        </label>
+        <input id="file" class="visually-hidden" type="file" accept="image/png,image/jpeg,image/webp" />
+        <p id="tip" class="note"></p>
+      </section>
+
+      <!-- 読み込み中やエラーの知らせ -->
+      <p id="status" class="card" role="status" hidden></p>
+
+      <!-- Web 上の画像を読むための許可を求める部分(必要なときだけ表示) -->
+      <section id="permission" class="card" hidden>
+        <p id="permissionText"></p>
+        <button id="grant" type="button" class="button"></button>
+        <p class="note" data-i18n="permissionNote"></p>
+      </section>
+
+      <!-- 結果 -->
+      <section id="result" hidden>
+        <div id="verdict" class="card verdict">
+          <img id="thumb" alt="" hidden />
+          <div>
+            <h2 id="verdictTitle"></h2>
+            <p id="verdictText"></p>
+            <p id="fileInfo" class="note"></p>
+          </div>
+        </div>
+
+        <section id="findingsCard" class="card">
+          <h2 data-i18n="findingsTitle"></h2>
+          <ul id="findings"></ul>
+        </section>
+
+        <section class="card">
+          <h2 data-i18n="caveatTitle"></h2>
+          <ul class="caveats">
+            <li data-i18n="caveat1"></li>
+            <li>
+              <span data-i18n="caveat2"></span>
+              <a href="https://verify.contentauthenticity.org/" target="_blank" rel="noopener noreferrer">verify.contentauthenticity.org</a>
+            </li>
+            <li data-i18n="caveat3"></li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="viewer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "extName": { "message": "AI Image Evidence Check" },
+  "extDescription": {
+    "message": "Shows what an image file says about its own origin: Content Credentials, AI labels, generator settings. Nothing is uploaded."
+  },
+  "actionTitle": { "message": "Open AI Image Evidence Check" },
+  "menuCheck": { "message": "Check this image for AI evidence" },
+
+  "tagline": { "message": "Reads what the file itself says. It does not guess from the pixels." },
+  "dropTitle": { "message": "Drop an image file here" },
+  "chooseFile": { "message": "Choose a file" },
+  "dropHint": { "message": "PNG, JPEG, or WebP. The file stays on your computer." },
+  "tipSave": {
+    "message": "Tip: screenshots and copy and paste lose the embedded data. Use the original file, or right-click an image on a web page and choose \"$1\"."
+  },
+  "statusLoading": { "message": "Reading the image…" },
+
+  "verdictAiTitle": { "message": "AI-generation evidence found" },
+  "verdictAiText": { "message": "Data embedded in this file says it was made with generative AI." },
+  "verdictAiEditedTitle": { "message": "Evidence of AI-assisted editing found" },
+  "verdictAiEditedText": {
+    "message": "Data embedded in this file says it includes content made with generative AI."
+  },
+  "verdictInfoTitle": { "message": "No AI evidence in the embedded data" },
+  "verdictInfoText": {
+    "message": "The file has embedded data, but none of it says the image was made with AI. This does not prove that the image is not AI-generated."
+  },
+  "verdictNoneTitle": { "message": "No embedded data found" },
+  "verdictNoneText": {
+    "message": "This file carries no origin information. That is common: many social networks and messaging apps remove it, and screenshots never have it. It tells you nothing about whether the image is AI-generated."
+  },
+  "verdictUnsupportedTitle": { "message": "This file type is not supported" },
+  "verdictUnsupportedText": { "message": "Supported types are PNG, JPEG, and WebP." },
+
+  "findingsTitle": { "message": "What the file says" },
+  "f_source_ai": { "message": "Declared as made by generative AI" },
+  "f_source_ai_composite": { "message": "Declared as including generative AI content" },
+  "f_source_other": { "message": "Declared source type" },
+  "f_software_ai": { "message": "Names a generative AI tool" },
+  "f_software": { "message": "Software" },
+  "f_credit_ai": { "message": "Credit line mentions AI" },
+  "f_camera": { "message": "Camera" },
+  "f_sd_parameters": { "message": "Stable Diffusion generation settings" },
+  "f_comfyui": { "message": "ComfyUI workflow" },
+  "f_novelai": { "message": "NovelAI generation data" },
+  "f_invokeai": { "message": "InvokeAI generation data" },
+  "f_text_other": { "message": "Other text in the file" },
+  "f_c2pa_present": { "message": "Content Credentials present, recorded by" },
+  "f_c2pa_unreadable": { "message": "Content Credentials data found, but it could not be read" },
+
+  "levelAi": { "message": "AI evidence" },
+  "levelAiEdit": { "message": "AI-assisted" },
+  "levelInfo": { "message": "Info" },
+  "srcC2pa": { "message": "Content Credentials (C2PA)" },
+  "srcXmp": { "message": "XMP metadata" },
+  "srcExif": { "message": "EXIF metadata" },
+  "srcPngText": { "message": "PNG text" },
+
+  "caveatTitle": { "message": "How to read this result" },
+  "caveat1": {
+    "message": "This shows what the file claims. Embedded data can be removed or forged, so treat it as evidence, not as proof."
+  },
+  "caveat2": {
+    "message": "Content Credentials signatures are not verified here. To verify them, use the official tool:"
+  },
+  "caveat3": { "message": "Nothing is uploaded. The analysis runs inside your browser." },
+
+  "permissionText": { "message": "To read this image, the extension needs your permission to access $1." },
+  "permissionButton": { "message": "Allow access to $1" },
+  "permissionNote": {
+    "message": "The permission is used only to download the image file for analysis. No cookies are sent. You can remove it at any time in the extension's settings, or skip it: save the image and drop the file here instead."
+  },
+
+  "errTooLarge": { "message": "This file is larger than 40 MB." },
+  "errRead": { "message": "The file could not be read." },
+  "errBadUrl": { "message": "The image address is not valid." },
+  "errBlob": {
+    "message": "This image exists only inside the web page, so the extension cannot load it. Save the image and drop the file here."
+  },
+  "errRefused": {
+    "message": "The image could not be downloaded from the site. Save the image and drop the file here."
+  },
+  "errUrlTooLong": {
+    "message": "This image is embedded directly in the page and is too large to pass along. Save the image and drop the file here."
+  }
+}
